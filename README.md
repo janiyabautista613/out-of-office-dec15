@@ -1,5 +1,9 @@
 # Out of Office, Out of Patience
 
+[![make.fun](https://make.fun/badge/u-kilnforge-auto-out-of-office-out-of-patience-5c847617.svg)](https://make.fun/bounty/u-kilnforge-auto-out-of-office-out-of-patience-5c847617)
+[![rank](https://make.fun/badge/u-kilnforge-auto-out-of-office-out-of-patience-5c847617/janiyabautista613/out-of-office-dec15/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-out-of-office-out-of-patience-5c847617/leaderboard)
+[![reward](https://make.fun/badge/u-kilnforge-auto-out-of-office-out-of-patience-5c847617/janiyabautista613/out-of-office-dec15/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-out-of-office-out-of-patience-5c847617)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Python](https://img.shields.io/badge/python-3.13-blue)
 ![make.fun](https://img.shields.io/badge/make.fun-bounty-purple)
